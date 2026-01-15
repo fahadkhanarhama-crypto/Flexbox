@@ -1,0 +1,78 @@
+head>
+<title>CSS Flexbox</title>
+<style>
+.container {
+border: 2px solid red;
+display: flex;
+height: 100px;
+background-color: #E2DFFF;
+justify-content: space-around;
+align-items: center;
+flex-direction: row;
+}
+.item {
+height: 62px;
+width: 92px;
+border: 2px solid black;
+margin: 4px;
+flex-grow: 0;
+}
+.item1 {
+flex-grow: 2;
+background-color: #99FFF3;
+}
+.item2 {
+flex-grow: 1;
+background-color: yellow;
+}
+.item3 {
+background-color: #EEFFC5;
+}
+.item4 {
+background-color: #FFCDF2;
+}
+.item5 {
+flex-grow: 1;
+background-color: #49FF0F;
+}
+div {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+}
+div img {
+width: 400px;
+height: 300px;
+border: 2px solid #ff3d0036;
+border-radius: 13px;
+box-shadow: 4px 7px 7px 0px #00000042;
+cursor: pointer;
+transition: 400ms;
+}
+div img: hover{
+filter: grayscale(1);
+transform: sclae(1.03);
+}
+</style>
+</head>
+<body>
+<font size="5">
+<main>
+<div class="container">
+<div class="item item1"><b><a href="#">Home</a></b></div>
+<div class="item item2"><b><a href="#">Travel Iternary</a></b></div>
+<div class="item item3"><b><a href="#">Blogs</a></b></div>
+<div class="item item4"><b><a href="#">Vlogs</a></b></div>
+<div class="item item5"><b><a href="#">ContactUs</a></b></div>
+<font color="black">
+<h1 align="center"><b><ins>Welcome to Travelogue!!</ins></b></h1>
+</font>
+<div>
+<img src="C:\Users\arham\Downloads\im.jpeg">
+<img src="C:\Users\arham\Downloads\im2.jpeg">
+<img src="C:\Users\arham\Downloads\im5.jpeg">
+</div>
+</body>
+</html>
+Output
